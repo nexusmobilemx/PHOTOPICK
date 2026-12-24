@@ -1,0 +1,15 @@
+{
+  "name": "PhotoPick by @rockrphoto",
+  "short_name": "PhotoPick",
+  "description": "Ve las fotos de tu tarjeta SD, marca las mejores y cópialas con su RAW a tus carpetas.",
+  "lang": "es-MX",
+  "start_url": "PhotoPick.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#050807",
+  "theme_color": "#050807",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
